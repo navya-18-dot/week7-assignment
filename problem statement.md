@@ -1,0 +1,1 @@
+Tackle the classic House Prices dataset from Kaggle, but with a focus on feature engineering and model selection. Your goal is to create novel features, select the most predictive ones, and build a robust model that generalizes well. This project will teach you how raw data becomes predictive power through thoughtful feature engineering.
